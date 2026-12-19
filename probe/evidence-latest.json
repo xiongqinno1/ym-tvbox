@@ -18,8 +18,8 @@
  "cms_probe": {
   "probed": 39,
   "verdicts": {
-   "alive": 24,
-   "uncertain": 7,
+   "alive": 25,
+   "uncertain": 6,
    "dead": 8
   }
  },
